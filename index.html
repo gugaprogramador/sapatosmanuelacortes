@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Catálogo digital da Manuela Côrtes. Filtre por numeração e faça seu pedido pelo PIX ou WhatsApp.">
+  <title>Manuela Côrtes | Catálogo Digital</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header id="site-header" class="site-header">
+    <div class="container nav-content">
+      <a href="#topo" class="brand">
+        <img class="brand-logo js-store-logo" src="https://placehold.co/120x120/241c18/d9c3a3?text=MC" alt="" aria-hidden="true">
+        <span id="brand-name">Manuela Côrtes</span>
+      </a>
+      <nav aria-label="Navegação principal" class="nav-actions">
+        <a href="#catalogo" class="nav-link">Coleção</a>
+        <a id="nav-whatsapp" class="btn-nav-wa" href="#" target="_blank" rel="noopener noreferrer">
+          WhatsApp
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="topo">
+    <!-- Hero com imagem de fundo + parallax + película marrom -->
+    <section id="hero-section" class="hero">
+      <div id="hero-bg" class="hero-bg" aria-hidden="true"></div>
+      <div class="hero-overlay" aria-hidden="true"></div>
+
+      <div class="container hero-content reveal">
+        <span class="eyebrow">Coleção Atual • Atendimento Personalizado</span>
+        <h1>Elegância que acompanha o seu ritmo.</h1>
+        <p class="hero-subtitle">
+          Calçados pensados para unir design atemporal, conforto real e escolha rápida pela sua numeração.
+        </p>
+        <div class="hero-actions">
+          <a href="#catalogo" class="btn-primary">Ver coleção</a>
+          <a id="hero-whatsapp" class="btn-secondary" href="#" target="_blank" rel="noopener noreferrer">
+            Falar no WhatsApp
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Diferenciais -->
+    <section class="highlights" aria-label="Diferenciais da loja">
+      <div class="container highlights-grid">
+        <div class="highlight-card reveal" style="--delay: 0ms;">
+          <span class="highlight-num" aria-hidden="true">01</span>
+          <h2>Conforto real</h2>
+          <p>Modelos selecionados para acompanhar a rotina inteira sem abrir mão do estilo.</p>
+        </div>
+        <div class="highlight-card reveal" style="--delay: 140ms;">
+          <span class="highlight-num" aria-hidden="true">02</span>
+          <h2>Filtro inteligente</h2>
+          <p>Veja em segundos apenas os pares disponíveis na sua numeração.</p>
+        </div>
+        <div class="highlight-card reveal" style="--delay: 280ms;">
+          <span class="highlight-num" aria-hidden="true">03</span>
+          <h2>Atendimento direto</h2>
+          <p>Escolha o modelo, pague no PIX ou finalize sem burocracia no WhatsApp.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Vitrine e Filtros -->
+    <section id="catalogo" class="catalog-section" aria-labelledby="catalog-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">Vitrine Digital</span>
+          <h2 id="catalog-heading">O par certo muda o passo e a postura.</h2>
+        </div>
+
+        <div class="filters reveal" aria-label="Filtros do catálogo">
+          <div class="filter-group">
+            <span class="filter-label">Filtrar por numeração</span>
+            <div id="size-filters" class="filter-pills" role="group" aria-label="Numerações disponíveis"></div>
+          </div>
+
+          <div class="filter-group">
+            <span class="filter-label">Categoria</span>
+            <div id="category-filters" class="filter-pills" role="group" aria-label="Categorias de produtos"></div>
+          </div>
+        </div>
+
+        <div class="results-bar">
+          <p id="results-count" class="results-count" aria-live="polite"></p>
+          <button type="button" id="btn-clear-filters" class="btn-link" hidden>
+            Limpar filtros
+          </button>
+        </div>
+
+        <div id="product-grid" class="product-grid" aria-label="Lista de produtos"></div>
+
+        <div id="empty-state" class="empty-state" hidden>
+          <p>Nenhum modelo disponível com essa combinação de filtros.</p>
+          <button type="button" id="btn-reset-empty" class="btn-secondary-dark">
+            Mostrar todos os modelos
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Chamada Final -->
+    <section class="cta-banner reveal" aria-label="Atendimento via WhatsApp">
+      <div class="container cta-box">
+        <div>
+          <span class="eyebrow">Atendimento humano</span>
+          <h2>Em dúvida entre dois modelos ou sobre a forma do calçado?</h2>
+          <p>Fale com a nossa equipe no WhatsApp e receba ajuda para escolher o número ideal.</p>
+        </div>
+        <a id="cta-whatsapp" class="btn-whatsapp-cta" href="#" target="_blank" rel="noopener noreferrer">
+          Chamar no WhatsApp
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <img class="footer-logo js-store-logo" src="https://placehold.co/120x120/241c18/d9c3a3?text=MC" alt="Logo Manuela Côrtes" loading="lazy">
+      <p class="footer-brand">Manuela Côrtes — Catálogo Digital</p>
+      <p class="footer-lgpd">
+        <strong>Aviso de privacidade (LGPD):</strong> Este site é 100% estático, não utiliza cookies de rastreamento e não armazena dados pessoais.
+      </p>
+      <p class="footer-note">
+        Disponibilidade sujeita à confirmação no atendimento via WhatsApp. © <span id="current-year"></span>
+      </p>
+    </div>
+  </footer>
+
+  <!-- Modal de Pagamento PIX -->
+  <div id="pix-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="pix-modal-title" hidden>
+    <div class="modal-card">
+      <div class="modal-header">
+        <div class="modal-title-wrap">
+          <img class="modal-logo js-store-logo" src="https://placehold.co/120x120/241c18/d9c3a3?text=MC" alt="" aria-hidden="true">
+          <div>
+            <span class="eyebrow modal-eyebrow">Pagamento Instantâneo</span>
+            <h2 id="pix-modal-title">Pagar com PIX</h2>
+          </div>
+        </div>
+        <button type="button" id="pix-modal-close" class="modal-close" aria-label="Fechar janela de pagamento">
+          &times;
+        </button>
+      </div>
+
+      <p id="pix-product-summary" class="pix-summary"></p>
+
+      <ol class="pix-steps">
+        <li>Copie o código <strong>PIX Copia e Cola</strong> abaixo.</li>
+        <li>Abra o app do seu banco, vá em <strong>PIX &gt; Copia e Cola</strong> e confira o valor.</li>
+        <li>Depois de pagar, clique no botão verde para enviar o comprovante no WhatsApp.</li>
+      </ol>
+
+      <label for="pix-copy-input" class="pix-label">Código PIX Copia e Cola:</label>
+      <div class="pix-code-box">
+        <input id="pix-copy-input" class="pix-input" type="text" readonly aria-label="Código PIX Copia e Cola">
+        <button type="button" id="btn-copy-pix" class="btn-copy-pix">Copiar código</button>
+      </div>
+      <p id="pix-copy-feedback" class="pix-feedback" aria-live="polite"></p>
+
+      <a id="btn-pix-whatsapp" class="btn-whatsapp" href="#" target="_blank" rel="noopener noreferrer">
+        Já paguei — Enviar comprovante no WhatsApp
+      </a>
+
+      <p class="pix-disclaimer">
+        A reserva e a confirmação do pedido acontecem após o envio do comprovante e conferência pela loja.
+      </p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
