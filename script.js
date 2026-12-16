@@ -1,9 +1,10 @@
 const CONFIG = {
   nomeLoja: "Manuela Côrtes",
-  whatsapp: "5521970202051",
+  whatsapp: "5521977155966",
   numeracoes: [34, 35, 36, 37, 38, 39, 40],
 
-  logo: "img/logo.png", // se for JPG use "img/logo.jpg"; se ainda não tiver, mantenha o link do placeholder
+  // Quando salvar a logo da loja na pasta img/, troque abaixo para "img/logo.png"
+  logo: "https://placehold.co/160x160/241c18/d9c3a3?text=MC",
   fotoFundoHero: "img/fundo-hero.jpg",
 
   pix: {
